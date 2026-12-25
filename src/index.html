@@ -1,79 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Todo App</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            margin: 2rem;
-            background-color: #f4f4f9;
-        }
-        h1 {
-            color: #333;
-        }
-        #todo-form {
-            margin-bottom: 1rem;
-        }
-        #todo-input {
-            padding: 0.5rem;
-            font-size: 1rem;
-            width: 300px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-        }
-        #add-btn {
-            padding: 0.5rem 1rem;
-            font-size: 1rem;
-            border: none;
-            background-color: #007bff;
-            color: white;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        #add-btn:hover {
-            background-color: #0056b3;
-        }
-        ul {
-            list-style-type: none;
-            padding: 0;
-        }
-        li class="flex justify-between items-center bg-gray-100 rounded p-3 shadow"
-            background: white;
-            margin-bottom: 0.5rem;
-            padding: 0.5rem;
-            border-radius: 4px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        .delete-btn class="bg-red-500 hover:bg-red-600 text-white px-3 py-1 rounded focus:outline-none focus:ring-2 focus:ring-red-400"
-            background-color: #dc3545;
-            border: none;
-            color: white;
-            padding: 0.3rem 0.6rem;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-        .delete-btn:hover {
-            background-color: #a71d2a;
-        }
-    </style>
+    <script src="https://cdn.tailwindcss.com"></script>
 </head>
-<body>
-<div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
-  <div class="container">
+<body class="bg-gray-100 font-sans">
+  <div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
+    <h1 class="text-2xl font-bold mb-6 text-center text-gray-800">Todo App</h1>
     <form id="todo-form" class="flex mb-4">
-</div>
-        <input type="text" id="todo-input" placeholder="Enter a new todo" required class="flex-grow border border-gray-300 rounded-l px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500" />
-        <button type="submit" id="add-btn" class="bg-blue-600 text-white px-4 py-2 rounded-r hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500">Add</button>
+      <input
+        type="text"
+        id="todo-input"
+        placeholder="Enter a new todo"
+        required
+        class="flex-grow border border-gray-300 rounded-l px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      />
+      <button
+        type="submit"
+        id="add-btn"
+        class="bg-blue-600 text-white px-4 py-2 rounded-r hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+        Add
+      </button>
     </form>
     <ul id="todo-list" class="space-y-2"></ul>
-
     <script src="app.js"></script>
-<style> li.delete-btn { all: unset; cursor: pointer; } </style>
   </div>
 </body>
 </html>
