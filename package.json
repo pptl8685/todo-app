@@ -1,0 +1,12 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "A simple todo app",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "npx http-server src -p 3000"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}
