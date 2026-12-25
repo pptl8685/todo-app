@@ -5,27 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Todo App</title>
     <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
 </head>
-<body class="bg-gray-100 font-sans">
-  <div class="max-w-md mx-auto mt-10 p-6 bg-white rounded-lg shadow-md">
-    <h1 class="text-2xl font-bold mb-6 text-center text-gray-800">Todo App</h1>
-    <form id="todo-form" class="flex mb-4">
+<body class="bg-gradient-to-r from-blue-100 via-purple-100 to-pink-100 font-sans">
+  <div class="max-w-md mx-auto mt-16 p-8 bg-white rounded-xl shadow-lg">
+    <div class="flex items-center space-x-3 mb-6">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+      </svg>
+      <div>
+        <h1 class="text-3xl font-extrabold text-gray-900">Todo App</h1>
+        <p class="text-sm text-gray-500">Organize your tasks efficiently</p>
+      </div>
+    </div>
+    <form id="todo-form" class="flex mb-6">
       <input
         type="text"
         id="todo-input"
         placeholder="Enter a new todo"
         required
-        class="flex-grow border border-gray-300 rounded-l px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        class="flex-grow border border-gray-300 rounded-l-md px-4 py-3 text-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
       />
       <button
         type="submit"
         id="add-btn"
-        class="bg-blue-600 text-white px-4 py-2 rounded-r hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        class="bg-blue-600 text-white px-6 py-3 rounded-r-md hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-blue-500"
+        aria-label="Add todo"
       >
         Add
       </button>
     </form>
-    <ul id="todo-list" class="space-y-2"></ul>
+    <ul id="todo-list" class="space-y-3 min-h-[120px]"></ul>
+    <p id="empty-state" class="text-center text-gray-400 italic">No todos yet. Add your first task!</p>
     <script src="app.js"></script>
   </div>
 </body>
